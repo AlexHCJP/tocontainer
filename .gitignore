@@ -10,6 +10,3 @@ pubspec.lock
 
 # System files
 .DS_Store
-
-# Points at the uncontainer checkout next door
-pubspec_overrides.yaml
