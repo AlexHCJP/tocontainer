@@ -1,0 +1,15 @@
+# https://dart.dev/guides/libraries/private-files
+# Created by `dart pub`
+.dart_tool/
+
+# FVM Version Cache
+.fvm/
+# Built pages
+build/
+pubspec.lock
+
+# System files
+.DS_Store
+
+# Points at the uncontainer checkout next door
+pubspec_overrides.yaml

@@ -1,0 +1,29 @@
+# Example
+
+```shell
+tocontainer          # show what would change
+tocontainer --apply  # rewrite the files
+```
+
+Before:
+
+```dart
+Padding(
+  padding: const EdgeInsets.all(8),
+  child: SizedBox(
+    width: 100,
+    child: ColoredBox(color: const Color(0xFFFF0000), child: const Text('Hi')),
+  ),
+)
+```
+
+After:
+
+```dart
+Container(
+  margin: const EdgeInsets.all(8),
+  width: 100,
+  color: const Color(0xFFFF0000),
+  child: const Text('Hi'),
+)
+```

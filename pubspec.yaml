@@ -1,0 +1,30 @@
+name: tocontainer
+description: >-
+  Collects nested Flutter widgets such as Padding, SizedBox, ColoredBox and
+  Align into one Container, without changing the layout. One command.
+version: 0.1.0
+
+homepage: https://github.com/bangertstudio-kz/tocontainer
+repository: https://github.com/bangertstudio-kz/tocontainer
+issue_tracker: https://github.com/bangertstudio-kz/tocontainer/issues
+
+topics:
+  - flutter
+  - container
+  - refactoring
+  - codemod
+  - cli
+
+environment:
+  sdk: ^3.13.0
+
+executables:
+  tocontainer:
+
+dependencies:
+  analyzer: ^14.8.0
+  uncontainer: ^0.1.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
